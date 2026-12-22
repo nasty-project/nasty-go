@@ -1,9 +1,9 @@
 module github.com/nasty-project/nasty-go
 
-go 1.27.3
+go 1.27.5
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.17
 	k8s.io/klog/v2 v2.140.0
 )
 
